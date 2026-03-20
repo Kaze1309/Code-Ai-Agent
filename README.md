@@ -28,7 +28,7 @@ uv run main.py "prompt" --verbose
 
 uv will automatically handle all dependencies for you.
 
-3. Make sure to specify the path in call_functions.py for directory you want to work in.
+3. Make sure to specify the path in call_functions.py for directory you want to work the agent in.
 
 ## How It Works
 
