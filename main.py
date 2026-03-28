@@ -33,7 +33,7 @@ def main():
         except Exception as e:
             print(f"Error in generate_content: {e}")
 
-    print(f"Maximum iterations ({MAX_ITERS}) reached")
+    print(f"Maximum iterations ({MAX_ITERS}) reached. Problems could not be resolved.")
     sys.exit(1)
 
 
