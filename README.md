@@ -1,5 +1,5 @@
-# Code-Ai-Agent
-Built a simple coding agent based on google genai library and Python.
+# PyFixer
+Built a coding agent based on Google Genai library and Python.
 
 ## Features
 
@@ -17,8 +17,8 @@ Built a simple coding agent based on google genai library and Python.
 ## Installation & Usage
 1. Clone the repository
 ```bash
-   git clone https://github.com/Kaze1309/Code-Ai-Agent.git
-   cd Code-Ai-Agent
+   git clone https://github.com/Kaze1309/PyFixer.git
+   cd PyFixer
 ```
 
 2. Make sure you have [uv](https://docs.astral.sh/uv/) installed, then simply run:
